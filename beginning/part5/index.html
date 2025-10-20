@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Part 5</title>
+  <!-- Script in the head per Step 5 -->
+  <script src="./js/dom-practice.js"></script>
+  <style>button{margin:.4rem 0; padding:.5rem 1rem;}</style>
+</head>
+<body>
+  <h1>Part 5 — Event Model</h1>
+  <!-- Step 1: inline attribute, calls function that alerts the exact message -->
+  <button onclick="alert('I have been clicked')">Inline Attribute</button><br>
+  <!-- Step 2/3/4: JS attaches after DOM is ready -->
+  <button id="btn-onclick">.onclick assignment</button><br>
+  <button id="btn-named">addEventListener (named)</button><br>
+  <button id="btn-inline">addEventListener (inline)</button>
+</body>
+</html>
